@@ -1,26 +1,3 @@
-## Entities
-
-- FaceEntity (Entity) : can be assigned to a face
-
-- Object (abstract DynamicEntity) : objects take up a certain fixed size block of voxels
-    - Attributes
-        - Orient face : aligns to center of face. Some objects only allow certain faces
-    - Properties
-        - Rotation about face normal
-
-- Volume (abstract Entity)
-
-- Substance (DynamicEntity,Volume)
-    - Attributes
-        - Voxels
-
-- Map (Volume)
-    - Properties
-        - Sky
-        - Lighting settings
-        - Gravity direction : 6 choices
-        - Gravity strength
-
 ## Objects
 
 - Ball (Object)
