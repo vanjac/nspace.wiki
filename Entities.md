@@ -32,8 +32,6 @@
     - Properties
         - Range
 
-- Player Look At (Sensor)
-
 ## Behaviors
 
 - Clone (Behavior for DynamicEntity) : once when enabled. clone starts at initial position with initial properties
