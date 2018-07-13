@@ -32,10 +32,6 @@
     - Properties
         - Range
 
-- In Camera (Sensor)
-    - Properties
-        - Max distance
-
 ## Behaviors
 
 - Clone (Behavior for DynamicEntity) : once when enabled. clone starts at initial position with initial properties
