@@ -25,7 +25,7 @@
 
 - Touch (ActivatedSensor)
     - Properties
-        - Min velocity : meters/second
+        - Min velocity : relative velocity, meters/second
         - Side : 6 choices + Any. Compares relative positions and velocities.
 
 - In Range (ActivatedSensor)
