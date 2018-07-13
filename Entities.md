@@ -34,11 +34,6 @@
 
 - Player Look At (Sensor)
 
-- Motion (Sensor)
-    - Properties
-        - Min velocity : meters/second
-        - Min rotation veloctiy : degrees/second
-
 ## Behaviors
 
 - Clone (Behavior for DynamicEntity) : once when enabled. clone starts at initial position with initial properties
