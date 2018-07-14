@@ -13,20 +13,13 @@
 
 - Tree (abstract Object) : procedural tree
     - Properties
-        - \[tree generation parameters\]
+        - [tree generation parameters]
 
 - Selection of trees
 
 - Note (Object)
     - Properties
         - Text
-
-## Sensors
-
-- Touch (ActivatedSensor)
-    - Properties
-        - Min velocity : relative velocity, meters/second
-        - Side : 6 choices + Any. Compares relative positions and velocities.
 
 ## Behaviors
 
