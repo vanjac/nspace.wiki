@@ -28,10 +28,6 @@
         - Min velocity : relative velocity, meters/second
         - Side : 6 choices + Any. Compares relative positions and velocities.
 
-- In Range (ActivatedSensor)
-    - Properties
-        - Range
-
 ## Behaviors
 
 - Clone (Behavior for DynamicEntity) : once when enabled. clone starts at initial position with initial properties
