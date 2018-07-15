@@ -84,13 +84,6 @@
     - Properties
         - Message
 
-- Light (Behavior for Entity) : point light with halo
-    - Properties
-        - Size
-        - Color
-        - Intensity
-        - Glow? : halo effect
-
 - Fire (Behavior for Entity)
     - Properties
         - Spread
