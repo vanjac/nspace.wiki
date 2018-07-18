@@ -30,9 +30,10 @@
         - [physics parameters]
         - Can be picked up?
 
-- Thruster (Behavior for DynamicEntity with Physics)
+- Force (Behavior for DynamicEntity with Physics)
     - Properties
-        - Continuous?
+        - Mode : Impulse / Continuous
+        - Ignore mass?
         - Strength
         - TARGET
         - Arc angle
