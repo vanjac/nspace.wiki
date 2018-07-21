@@ -1,9 +1,8 @@
 ## Objects
 
 - Ball (Object)
-    - Properties
-        - Material : color only with alpha, allow all modes except Add/Multiply
-        - Size
+    - Add properties
+        - Size : 1/4, 1/2, or whole numbers
 
 - Selection of meshes with skin choices
 
@@ -24,28 +23,26 @@
 ## Behaviors
 
 - Clone (Behavior for DynamicEntity) : once when enabled. clone starts at initial position with initial properties
-
-- Physics (Behavior for DynamicEntity with Solid)
     - Properties
-        - [physics parameters]
+        - [same as Teleport]
+
+- Physics (Behavior for DynamicEntity)
+    - Add properties
         - Can be picked up?
 
-- Force (Behavior for DynamicEntity with Physics)
-    - Properties
-        - Mode : Impulse / Continuous
-        - Ignore mass?
-        - Strength
-        - TARGET
+- Force (Behavior for DynamicEntity)
+    - Add properties
         - Arc angle
 
-- Alternate Gravity (Behavior for DynamicEntity with Physics)
+- Alternate Gravity (Behavior for DynamicEntity)
     - Properties
-        - Direction : 6 choices
+        - Direction : TARGET
         - Strength
 
 - MotionBehavior (abstract Behavior for DynamicEntity) : different objects will achieve motion in different ways. For example, characters will walk, and meshes will float
     - Properties
         - Speed : meters/second
+        - Hover : disable object's default motion and move by gliding
 
 - Move With (MotionBehavior) : like parenting (use LateUpdate)
     - Properties
@@ -111,15 +108,15 @@
         - Target face entity
         - Allow movement through?
 
-- Climbable (Behavior for FaceEntity)
+- Ladder (Behavior for FaceEntity)
 
-- Bouncy (Behavior for FaceEntity)
+- Bouncy (Behavior for FaceEntity or DynamicEntity)
     - Properties
-        - Bounciness
+        - Bounciness : Maximum combine mode
 
-- Slippery (Behavior for FaceEntity)
+- Slippery (Behavior for FaceEntity or DynamicEntity)
     - Properties
-        - Friction
+        - Friction : Minimum combine mode
 
 - Conveyor (Behavior for FaceEntity)
     - Properties
@@ -150,10 +147,6 @@
     - Properties
         - Direction : 6 choices
         - Speed
-
-- Water (Behavior for Volume)
-    - Properties
-        - Density
 
 - Save Checkpoint (Behavior for Entity)
 
