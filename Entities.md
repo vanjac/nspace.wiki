@@ -97,33 +97,33 @@
         - Velocity
         - Arc angle
 
-- Paint (Behavior for FaceEntity)
+- Paint (Behavior for Surface)
     - Properties
         - New material
         - New overlay
         - New orientation
 
-- Portal (Behavior for FaceEntity)
+- Portal (Behavior for Surface)
     - Properties
         - Target face entity
         - Allow movement through?
 
-- Ladder (Behavior for FaceEntity)
+- Ladder (Behavior for Surface)
 
-- Bouncy (Behavior for FaceEntity or DynamicEntity)
+- Bouncy (Behavior for Surface or DynamicEntity)
     - Properties
         - Bounciness : Maximum combine mode
 
-- Slippery (Behavior for FaceEntity or DynamicEntity)
+- Slippery (Behavior for Surface or DynamicEntity)
     - Properties
         - Friction : Minimum combine mode
 
-- Conveyor (Behavior for FaceEntity)
+- Conveyor (Behavior for Surface)
     - Properties
         - Direction : 4 choices
         - Speed
 
-- Scroll (Behavior for FaceEntity or Substance)
+- Scroll (Behavior for Surface or Substance)
     - Properties
         - Direction : 4 choices
         - Speed
