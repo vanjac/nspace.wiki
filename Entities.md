@@ -22,10 +22,6 @@
 
 ## Behaviors
 
-- Clone (Behavior for DynamicEntity) : once when enabled. clone starts at initial position with initial properties
-    - Properties
-        - [same as Teleport]
-
 - Physics (Behavior for DynamicEntity)
     - Add properties
         - Can be picked up?
