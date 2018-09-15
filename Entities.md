@@ -35,10 +35,10 @@
         - Direction : TARGET
         - Strength
 
-- MotionBehavior (abstract Behavior for DynamicEntity) : different objects will achieve motion in different ways. For example, characters will walk, and meshes will float
+- MotionBehavior (abstract Behavior for DynamicEntity)
     - Properties
         - Speed : meters/second
-        - Hover : disable object's default motion and move by gliding
+        - Mode: Fly/Navigate : in Navigate mode, different objects will achieve motion in different ways. For example, characters will walk, balls will roll, and substances will slide along the ground
 
 - Move With (MotionBehavior) : like parenting (use LateUpdate)
     - Properties
