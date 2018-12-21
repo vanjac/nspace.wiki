@@ -36,34 +36,32 @@
         - Strength
 
 - MotionBehavior (abstract Behavior for DynamicEntity)
-    - Properties
-        - Speed : meters/second
+    - Add properties
         - Mode: Fly/Navigate : in Navigate mode, different objects will achieve motion in different ways. For example, characters will walk, balls will roll, and substances will slide along the ground
-
-- Move With (MotionBehavior) : like parenting (use LateUpdate)
-    - Properties
-        - Entity
 
 - Navigate (MotionBehavior)
     - Properties
         - Entity
-        - Toward/Away?
+        - Speed : negative to move away from entity
 
 - Wander (MotionBehavior)
     - Properties
+        - Speed
         - Change direction rate
         - Pause frequency (percentage)
         - Focus entity
         - Range
 
-- RotationBehavior (abstract Behavior for DynamicEntity)
-    - Properties
-        - Speed : degrees/second
+- Spin (MotionBehavior)
+    - Add properties
         - Axis : 3 options
+        - Center entity
 
-- Face Toward (RotationBehavior)
+- Face Toward (MotionBehavior)
     - Properties
         - TARGET
+        - Yaw?
+        - Pitch?
 
 - Sound (Behavior for Entity)
     - Properties
