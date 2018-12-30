@@ -14,6 +14,15 @@
     - Properties
         - [tree generation parameters]
 
+- Passage (Object) : appears as an infinite hallway from one side only. Walking through can take the player to another world. Opens and closes based on sensor.
+    - Properties
+        - Color
+        - Destination World : goes to passage with matching tag. If None, ends the game.
+
+- Player (object)
+    - Add properties
+        - Start in passage
+
 - Selection of trees
 
 - Note (Object)
