@@ -77,9 +77,11 @@
         - Sound
         - Loop?
         - Volume
-        - Speed
+        - Pitch
         - Start fade distance
         - End fade distance
+        - Fade in time
+        - Fade out time
 
 - Speech Bubble (Behavior for Entity)
     - Properties
