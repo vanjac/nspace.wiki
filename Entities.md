@@ -75,7 +75,7 @@
 - Sound (Behavior for Entity)
     - Properties
         - Sound
-        - Loop?
+        - Play mode: Once, Loop, Background
         - Volume
         - Pitch
         - Start fade distance
