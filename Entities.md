@@ -1,20 +1,5 @@
 ## Behaviors
 
-- Fire (Behavior for Entity)
-    - Properties
-        - Spread
-        - Height
-
-- Particles (Behavior for Entity)
-    - Properties
-        - Num particles
-        - Color
-        - Explosiveness
-        - Continuous?
-        - TARGET
-        - Velocity
-        - Arc angle
-
 - Paint (Behavior for Surface)
     - Properties
         - New material
@@ -44,26 +29,6 @@
 - Scroll (Behavior for Surface or Substance)
     - Properties
         - Direction : 4 choices
-        - Speed
-
-- Fog (Behavior for Volume) : volumetric fog
-    - [properties]
-
-- ParticleEffect (abstract Behavior for Volume)
-    - Properties
-        - Color
-        - Size
-        - Density
-
-- Rain (ParticleEffect)
-
-- Snow (ParticleEffect)
-
-- Dust (ParticleEffect)
-
-- Wind (Behavior for Volume with ParticleEffect) : only affects particles
-    - Properties
-        - Direction : 6 choices
         - Speed
 
 - Save Checkpoint (Behavior for Entity)
